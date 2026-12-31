@@ -1,0 +1,1 @@
+module.exports=(req,res)=>{if(req.method!=='POST')return res.status(405).json({message:'Method tidak diizinkan.'});res.setHeader('Set-Cookie','adidos_session=; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=0');return res.status(200).json({message:'Logout berhasil.'})};
