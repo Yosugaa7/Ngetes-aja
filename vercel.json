@@ -1,3 +1,4 @@
+
 {
   "version": 2,
   "builds": [
@@ -6,15 +7,7 @@
       "use": "@vercel/node"
     },
     {
-      "src": "*.html",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "admin/*.html",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "assets/**",
+      "src": "**/*",
       "use": "@vercel/static"
     }
   ]
